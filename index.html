@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>MindBend Reels — Enter Your Own Mind</title>
+  <meta name="description" content="A vertical reels platform of psychological illusions. You think you're in control..." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Boot / Enter screen -->
+  <div id="boot" class="boot">
+    <div class="boot-inner">
+      <h1 class="logo glitch" data-text="MindBend">MindBend</h1>
+      <p class="tagline flicker">Enter your own mind.</p>
+      <button id="enterBtn" class="enter-btn">▶ ENTER</button>
+      <p class="warn">headphones recommended · contains flashing visuals</p>
+    </div>
+    <div class="scanline"></div>
+  </div>
+
+  <!-- Reels container -->
+  <main id="reels" class="reels" aria-live="polite"></main>
+
+  <!-- HUD -->
+  <div id="hud" class="hud hidden">
+    <div class="hud-left">
+      <span class="dot"></span>
+      <span id="aiLabel">MIND.AI · profiling…</span>
+    </div>
+    <div class="hud-right">
+      <span id="reelIndex">00</span>
+    </div>
+  </div>
+
+  <!-- Glitch overlay -->
+  <div id="glitchOverlay" class="glitch-overlay"></div>
+
+  <!-- Hidden clickable secret -->
+  <button id="secret" class="secret" aria-label="?">·</button>
+
+  <!-- End / verdict screen -->
+  <div id="verdict" class="verdict hidden">
+    <div class="verdict-inner">
+      <h2 class="glitch" data-text="THE SYSTEM KNEW">THE SYSTEM KNEW</h2>
+      <p id="verdictText"></p>
+      <button id="restartBtn" class="enter-btn">↺ Loop again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
